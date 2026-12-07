@@ -1,6 +1,6 @@
 # Alexandria
 
-Projeto de frontend de uma plataforma educacional com interface de login, cadastro e chat interativo.
+Projeto de frontend de uma plataforma educacional com interface de login, cadastro e chat interativo realizado durante desafio final da trilha de I.A e Dados no Geração Caldeira 2026.
 
 ## Como executar
 
@@ -16,4 +16,4 @@ Projeto de frontend de uma plataforma educacional com interface de login, cadast
 - `platao-atento.png` — imagem do personagem enquanto o usuário digita.
 - `platao-resposta.png` — imagem do personagem enquanto responde.
 
-**Importante:** NÃO altere os nomes das IMAGENS, pois o HTML utiliza esses nomes para carregá-las, se mudar os nomes não vai funcionar. E se quiser mudar de imagem usar PNG com o mesmo nome da fot que vai sair.
+**Importante:** NÃO altere os nomes das IMAGENS, pois o HTML utiliza esses nomes para carregá-las, se mudar os nomes não vai funcionar. Se quiser mudar de imagem usar formato PNG e com o mesmo nome da fota que vai sair.
